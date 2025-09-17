@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Allow all search engines to index the site
+Allow: /services/
+Allow: /locations/
+Allow: /contact
+Allow: /faq
+
+# Disallow admin or sensitive areas (none for this site)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://federalwayplumbing.com/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1

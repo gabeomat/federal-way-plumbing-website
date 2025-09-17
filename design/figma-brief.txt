@@ -1,0 +1,323 @@
+FIGMA AI DESIGN BRIEF: Federal Way Plumbing Experts Website
+================================================================
+
+BUSINESS OVERVIEW:
+Professional plumbing services company serving Federal Way and South King County, Washington. Licensed, insured plumbers providing emergency repairs, drain cleaning, water heater service, and comprehensive residential plumbing solutions. Focus on local expertise, 24/7 availability, and trust/credibility.
+
+BRAND PALETTE:
+Primary Blue: #1E40AF (trust, professionalism)
+Secondary Blue: #3B82F6 (reliability, service)
+Emergency Red: #DC2626 (urgency, 24/7 availability)
+Success Green: #059669 (satisfaction, eco-friendly)
+Warning Yellow: #D97706 (caution, attention)
+Neutral Gray: #374151 (text, backgrounds)
+Light Gray: #F3F4F6 (section backgrounds)
+White: #FFFFFF (clean, professional)
+
+DESIGN REQUIREMENTS:
+- Mobile-first responsive design (320px to 1440px+)
+- Professional, trustworthy aesthetic
+- Emergency service prominence
+- Local business credibility focus
+- Clear call-to-action hierarchy
+- Accessibility-compliant (WCAG 2.1 AA)
+
+==============================================================
+SECTION 1: HERO SECTION
+==============================================================
+
+LAYOUT: Full-width hero with split-screen design
+- LEFT SIDE (60%): Content area with emergency emphasis
+- RIGHT SIDE (40%): Trust indicators & emergency contact
+
+CONTENT HIERARCHY:
+1. Emergency Banner (top, red background):
+   "🚨 24/7 EMERGENCY SERVICE AVAILABLE - CALL NOW!"
+
+2. Main Headline (large, bold):
+   "Federal Way's #1 PLUMBING EXPERTS"
+   Subtext: "Licensed • Insured • Available 24/7"
+
+3. Value Proposition:
+   "Professional plumbing services for Federal Way and South King County. 
+   15+ years of local expertise with same-day service guaranteed."
+
+4. Primary CTA Buttons:
+   - EMERGENCY CALL: "(253) 555-0123" (large, red button)
+   - SCHEDULE SERVICE (secondary blue button)
+
+5. Trust Elements Grid (6 items, 2x3):
+   ✓ Licensed & Insured    ✓ 15+ Years Experience
+   ✓ 800+ 5-Star Reviews   ✓ Same-Day Service
+   ✓ Upfront Pricing      ✓ 100% Guaranteed
+
+VISUAL ELEMENTS:
+- Background: Subtle plumbing pattern or Federal Way cityscape
+- Professional plumber photo (right side)
+- License badge/certification icons
+- Star rating display (4.9/5 stars)
+
+MOBILE ADAPTATION:
+- Stack content vertically
+- Emergency banner remains prominent
+- CTA buttons full-width on mobile
+- Trust elements in 2x3 grid becomes 1x6 stack
+
+==============================================================
+SECTION 2: SERVICES/FEATURES GRID
+==============================================================
+
+LAYOUT: 3-column grid on desktop, 1-column on mobile
+Section Header: "Professional Plumbing Services"
+Subtitle: "Complete solutions for your home and business"
+
+SERVICE CARDS (3 primary services):
+
+CARD 1: Emergency Plumbing
+- Icon: 🚨 or wrench with emergency symbol
+- Headline: "24/7 Emergency Service"
+- Description: "Burst pipes, sewer backups, no hot water? We respond within 60 minutes with no extra fees for nights or weekends."
+- Features:
+  • Same rates 24/7
+  • 60-minute response
+  • Licensed professionals
+- CTA: "Call Emergency Line"
+- Color accent: Emergency red
+
+CARD 2: Drain Cleaning
+- Icon: 🔧 or drain symbol
+- Headline: "Professional Drain Cleaning"
+- Description: "Hydro jetting technology clears tough clogs and prevents future blockages. Video inspection included."
+- Features:
+  • Hydro jetting equipment
+  • Video camera inspection
+  • 90-day warranty
+- CTA: "Schedule Service"
+- Color accent: Primary blue
+
+CARD 3: Water Heater Service
+- Icon: 🔥 or water heater symbol
+- Headline: "Water Heater Experts"
+- Description: "Installation, repair, and maintenance for tank and tankless systems. Same-day installation available."
+- Features:
+  • Same-day installation
+  • 10-year warranty
+  • Energy rebates available
+- CTA: "Get Quote"
+- Color accent: Success green
+
+DESIGN ELEMENTS:
+- Clean card design with subtle shadows
+- Consistent icon style (outline or solid)
+- Hover effects with slight elevation
+- Mobile: Cards stack vertically with full width
+
+==============================================================
+SECTION 3: LOCATIONS GRID
+==============================================================
+
+LAYOUT: Interactive map-style grid
+Section Header: "Local Service Areas"
+Subtitle: "Expert plumbing throughout South King County"
+
+LOCATION CARDS (3x3 grid, 9 locations):
+
+PRIMARY LOCATIONS (larger cards):
+1. Federal Way - "Primary Service Area"
+   - Response time: 30-45 minutes
+   - Neighborhoods: Twin Lakes, Woodmont, Adelaide
+   - Local expertise: Hard water, aging infrastructure
+
+2. Des Moines - "Waterfront Specialists"
+   - Response time: 45-60 minutes
+   - Specialties: Marina properties, salt air corrosion
+   - Local expertise: Hillside drainage, coastal challenges
+
+3. Auburn - "Valley Experts"
+   - Response time: 45-75 minutes
+   - Specialties: Rural properties, well water systems
+   - Local expertise: Clay soil, flood considerations
+
+SECONDARY LOCATIONS (smaller cards):
+4. Kent        5. Renton      6. SeaTac
+7. Burien      8. Tukwila     9. All South King County
+
+VISUAL ELEMENTS:
+- Map background with service radius
+- Location pins with company branding
+- Response time indicators
+- Local landmark references
+- Color coding by response time (green=fastest, yellow=standard)
+
+MOBILE DESIGN:
+- Convert to vertical scrolling cards
+- Larger touch targets
+- Simplified map view
+- Primary locations featured first
+
+==============================================================
+SECTION 4: PROCESS STEPS
+==============================================================
+
+LAYOUT: Horizontal timeline design (4 steps)
+Section Header: "Our Proven Service Process"
+Subtitle: "Professional plumbing solutions you can trust"
+
+STEP DESIGN:
+Each step connected by arrow or line, numbered circles
+
+STEP 1: "Fast Response"
+Icon: 📞 Phone with speed lines
+Headline: "Call & We Respond"
+Description: "Licensed dispatcher answers immediately. We arrive within 60 minutes for emergencies, same-day for routine service."
+Visual: Phone → truck driving
+
+STEP 2: "Expert Diagnosis"
+Icon: 🔍 Magnifying glass with tools
+Headline: "Professional Assessment"
+Description: "Licensed technicians use advanced diagnostic tools to identify root causes, not just symptoms."
+Visual: Technician with diagnostic equipment
+
+STEP 3: "Upfront Pricing"
+Icon: 📋 Clipboard with checkmark
+Headline: "Transparent Estimate"
+Description: "Written estimate before work begins. No hidden fees, no surprises. You approve before we start."
+Visual: Estimate document with pricing
+
+STEP 4: "Guaranteed Work"
+Icon: ✅ Shield with checkmark
+Headline: "Quality Completion"
+Description: "Professional installation with cleanup. Full warranty protection and 100% satisfaction guarantee."
+Visual: Completed work with warranty badge
+
+DESIGN ELEMENTS:
+- Timeline connector between steps
+- Consistent icon style and sizing
+- Step numbers in branded circles
+- Progress indicators
+- Mobile: Vertical stack with connecting line
+
+==============================================================
+SECTION 5: FAQ SECTION
+==============================================================
+
+LAYOUT: Accordion-style expandable sections
+Section Header: "Frequently Asked Questions"
+Subtitle: "Get answers to common plumbing questions"
+
+FAQ STRUCTURE (8 questions):
+
+1. "Do you provide 24/7 emergency service?"
+   Answer highlights: 24/7 availability, 60-minute response, no extra fees
+
+2. "Are you licensed and insured?"
+   Answer highlights: WA License #PLUMBWA123456, $1M liability coverage
+
+3. "What areas do you serve?"
+   Answer highlights: Federal Way + 8 surrounding cities, local expertise
+
+4. "Do you provide written estimates?"
+   Answer highlights: Upfront pricing, no hidden fees, approval required
+
+5. "How quickly can you respond?"
+   Answer highlights: Same-day routine, 60-minute emergency response
+
+6. "What payment methods do you accept?"
+   Answer highlights: All major cards, financing available
+
+7. "Do you offer warranties?"
+   Answer highlights: 2-year labor, 10-year on major installations
+
+8. "What makes you different?"
+   Answer highlights: Local expertise, professional licensing, customer reviews
+
+DESIGN ELEMENTS:
+- Clean accordion interface
+- Plus/minus expand icons
+- Consistent typography hierarchy
+- Emergency contact prominent at bottom
+- Mobile: Touch-friendly tap targets
+
+==============================================================
+SECTION 6: CALL-TO-ACTION SECTION
+==============================================================
+
+LAYOUT: Split-section design with urgency emphasis
+Background: Gradient from primary blue to dark blue
+
+LEFT SIDE: Emergency CTA
+- Large headline: "PLUMBING EMERGENCY?"
+- Subtext: "Don't wait! Call now for immediate service"
+- Emergency button: "CALL (253) 555-0123" (red, prominent)
+- Features: "24/7 Available • 60-Min Response • Licensed Pros"
+
+RIGHT SIDE: Schedule CTA  
+- Headline: "Schedule Regular Service"
+- Subtext: "Book routine maintenance and installations"
+- Form elements:
+  • Service type dropdown
+  • Preferred date/time
+  • Contact information
+- Submit button: "Schedule Service" (green)
+
+TRUST REINFORCEMENT (bottom banner):
+- License badge + number
+- Insurance certification  
+- BBB rating
+- Google review stars
+- "Serving Federal Way Since 2008"
+
+MOBILE DESIGN:
+- Stack vertically with emergency CTA first
+- Full-width buttons
+- Simplified form with fewer fields
+- Touch-optimized interface
+
+==============================================================
+DESIGN SPECIFICATIONS
+==============================================================
+
+TYPOGRAPHY:
+Primary Font: Inter or similar (clean, professional)
+- Headings: Bold weights (700-800)
+- Body: Regular (400) and Medium (500)
+- Buttons: Semibold (600)
+
+BUTTON STYLES:
+Primary (Emergency): Red background, white text, large padding
+Secondary: Blue background, white text, standard padding  
+Tertiary: White background, blue border/text
+Ghost: Transparent background, colored text
+
+SPACING SYSTEM:
+Mobile: 16px base unit (16px, 32px, 48px, 64px)
+Desktop: 24px base unit (24px, 48px, 72px, 96px)
+
+BREAKPOINTS:
+Mobile: 320px - 767px
+Tablet: 768px - 1023px  
+Desktop: 1024px - 1440px
+Large: 1441px+
+
+IMAGERY STYLE:
+- Professional photography
+- Local Federal Way landmarks when possible
+- Real technicians and trucks
+- Before/after work examples
+- Authentic customer interactions
+
+ICONOGRAPHY:
+- Consistent outline or solid style
+- Professional plumbing-related icons
+- Emergency symbols for urgent services
+- Location pins for service areas
+- Trust indicators (shields, checkmarks)
+
+ACCESSIBILITY:
+- 4.5:1 color contrast minimum
+- Focus indicators on all interactive elements
+- Alt text for all images
+- Semantic heading structure
+- Keyboard navigation support
+
+This design brief provides comprehensive guidance for creating a professional, mobile-first website that establishes trust, emphasizes local expertise, and drives emergency service calls while maintaining strong conversion optimization throughout all sections.
